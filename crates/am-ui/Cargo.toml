@@ -22,6 +22,7 @@ am-auth.workspace = true
 am-connect.workspace = true
 am-platform.workspace = true
 am-fonts.workspace = true
+am-headphones.workspace = true
 am-output.workspace = true
 chrono.workspace = true
 sys-locale = "0.3"

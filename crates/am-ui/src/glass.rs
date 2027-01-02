@@ -100,6 +100,7 @@ mod artist;
 mod artists;
 mod artwork;
 mod artwork_inbox;
+mod auto_eq;
 mod big_player;
 mod blocking;
 mod card_motion;
@@ -2326,6 +2327,7 @@ impl AppTrait for GlassApp {
         let asking_about_folder = self.draw_folder_question(ctx, &shared.lock());
         let pairing_connect = self.draw_connect_pairing(ctx, &shared.lock());
         let asking_about_preset = self.draw_preset_question(ctx, &shared.lock());
+        let tuning_headphones = self.draw_auto_eq(ctx, &shared.lock());
         if pasted && !confirming_playlist_delete && !confirming_track_delete {
             self.paste_cover(&shared.lock(), words);
         }
@@ -2338,6 +2340,7 @@ impl AppTrait for GlassApp {
             && !asking_about_folder
             && !pairing_connect
             && !asking_about_preset
+            && !tuning_headphones
         {
             let scene = if self.big_player.open {
                 side_buttons::Scene::Player

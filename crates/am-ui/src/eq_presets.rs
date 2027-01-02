@@ -11,8 +11,8 @@ use crate::song_sound::SoundMsg;
 use crate::track_sync::EQUALIZERS;
 use crate::{local_editor, App, Message, Task};
 
-/// Letters of a name, at most.
-const LONGEST: usize = 40;
+/// Letters of a name, at most: the longest headphones and their target fit.
+const LONGEST: usize = 120;
 /// How many times loading can be undone.
 const MOST_UNDOS: usize = 20;
 

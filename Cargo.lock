@@ -602,6 +602,7 @@ dependencies = [
  "am-core",
  "am-db",
  "am-fonts",
+ "am-headphones",
  "am-local",
  "am-meta",
  "am-output",

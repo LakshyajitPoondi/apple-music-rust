@@ -18,6 +18,7 @@ mod arabic;
 mod artist;
 mod artist_pictures;
 mod artwork_disk;
+mod auto_eq;
 mod blocking;
 mod chrome;
 mod collection_menu;

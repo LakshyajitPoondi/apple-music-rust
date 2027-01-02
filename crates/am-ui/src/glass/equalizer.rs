@@ -25,7 +25,7 @@ const RATE: u32 = 48_000;
 const SLOP: f32 = 4.0;
 
 /// "64" and "16k".
-fn hertz(frequency: f32) -> String {
+pub(super) fn hertz(frequency: f32) -> String {
     if frequency < 1_000.0 {
         format!("{frequency:.0}")
     } else {
@@ -34,7 +34,7 @@ fn hertz(frequency: f32) -> String {
 }
 
 /// "+3" and "−4.5".
-fn decibels(gain: f32) -> String {
+pub(super) fn decibels(gain: f32) -> String {
     let size = (gain.abs() * 10.0).round() / 10.0;
     let sign = match gain {
         _ if size == 0.0 => "",
@@ -363,7 +363,7 @@ fn limiter(ui: &mut Ui, area: Rect, held: f32) {
 }
 
 /// Where a frequency is, from 0 to 1, and back.
-fn along(frequency: f32) -> f32 {
+pub(super) fn along(frequency: f32) -> f32 {
     let (least, most) = Point::FREQUENCIES;
     (frequency / least).ln() / (most / least).ln()
 }

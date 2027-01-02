@@ -55,6 +55,7 @@ am-platform = { path = "crates/am-platform" }
 am-connect = { path = "crates/am-connect" }
 am-airplay = { path = "crates/am-airplay" }
 am-fonts = { path = "crates/am-fonts" }
+am-headphones = { path = "crates/am-headphones" }
 am-ui = { path = "crates/am-ui" }
 
 anyhow = "1"

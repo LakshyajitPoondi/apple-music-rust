@@ -27,9 +27,9 @@ use crate::{widgets, App, Appearance, Message, Screen};
 /// Widest the rows get: beyond it a control is too far from its name.
 pub(super) const PAGE: f32 = 760.0;
 /// Least room for the words beside a control; with less it goes below them.
-const WORDS: f32 = 210.0;
+pub(super) const WORDS: f32 = 210.0;
 const CONTROL: f32 = 34.0;
-const PAD: Vec2 = vec2(18.0, 13.0);
+pub(super) const PAD: Vec2 = vec2(18.0, 13.0);
 
 const FORMATS: [(AudioFormat, &str, &str); 4] = [
     (
@@ -462,6 +462,7 @@ impl GlassApp {
                 });
             }
             Page::Effects => {
+                self.auto_eq_row(ui, &app.config().audio);
                 self.sound_settings(ui, app, &app.config(), app.services.engine.held());
                 group(ui, tr("Effects"), |ui| {
                     let start = ui.next_pos();
