@@ -153,6 +153,7 @@ impl App {
                     current.even_volume = audio.even_volume;
                     current.mono_audio = audio.mono_audio;
                     current.genre_equalizer = audio.genre_equalizer;
+                    current.auto_eq = audio.auto_eq;
                     // SoundMsg::Effect would edit the current song's override.
                     current.effect = audio.effect;
                 }
@@ -295,6 +296,7 @@ mod tests {
             audio.effects.push(saved.clone());
             audio.band_presets.push(bands.clone());
             audio.filter_presets.push(filters.clone());
+            audio.auto_eq = Some(Default::default());
             audio.preamp = -3.0;
             audio.preamp_fit = true;
             audio.even_volume = true;

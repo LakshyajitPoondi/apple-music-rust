@@ -6,7 +6,7 @@ use am_config::{AudioConfig, EqualizerPreset};
 use rust_glass::input::Key;
 use rust_glass::prelude::*;
 
-use super::settings::{button, row};
+use super::settings::{button, row, PAD, WORDS};
 use super::{form, GlassApp};
 use crate::eq_presets::{can_save, check, names, Kind, PresetMsg, Refusal};
 use crate::lang::{fill, tr};
@@ -17,6 +17,8 @@ const MENU: f32 = 190.0;
 const SAVE: f32 = 96.0;
 const MORE: f32 = 34.0;
 const GAP: f32 = 8.0;
+/// How much wider the menu gets where there is room, for the long names.
+const WIDER: f32 = 110.0;
 
 /// What is being asked, kept by the context under [`question`].
 #[derive(Clone)]
@@ -53,6 +55,18 @@ fn ask(ctx: &mut Context, kind: Kind, ask: Ask, name: &str) {
     ctx.set(question(), Some(question_now));
 }
 
+/// The width for the menu and its buttons in a row of `width`.
+fn control_width(width: f32) -> f32 {
+    let least = MENU + SAVE + MORE + GAP * 2.0;
+    let room = width - PAD.x * 2.0;
+    if room < least + WORDS {
+        // They go below the words, and have the whole row.
+        room
+    } else {
+        (room - WORDS - 20.0).clamp(least, least + WIDER)
+    }
+}
+
 impl GlassApp {
     fn preset(&self, message: PresetMsg) {
         self.send(Message::Sound(SoundMsg::Preset(message)));
@@ -82,7 +96,7 @@ impl GlassApp {
             Kind::Bands => tr("Save the bands and the preamp to find them here again."),
             Kind::Filters => tr("Save the filters and the preamp to find them here again."),
         };
-        let wide = MENU + SAVE + MORE + GAP * 2.0;
+        let wide = control_width(ui.available_width());
         row(ui, tr("Preset"), text, wide, |ui, width| {
             let start = ui.next_pos();
             let menu = width - SAVE - MORE - GAP * 2.0;
@@ -152,10 +166,17 @@ impl GlassApp {
         let width = ui.available_width();
         // A menu doesn't scroll by itself, and this one can be long.
         let tall = (ui.ctx.screen.height() - 60.0).max(120.0);
+        // The names as they are in the menu, with the room around them.
+        let size = ui.ctx.theme.body_size;
+        let longest = names(audio, kind).into_iter().fold(0.0_f32, |most, name| {
+            most.max(ui.ctx.measure(name, size, Weight::Medium).x)
+        });
+        let most = (ui.ctx.screen.width() - 16.0).max(width);
+        let menu_width = (longest + 64.0).clamp(width.max(230.0).min(most), most);
         let menu = MenuButton::new(label)
             .chevron()
             .min_width(width)
-            .menu_width(width.max(230.0))
+            .menu_width(menu_width)
             .show(ui, |ui| {
                 let list = ScrollArea::new().id("equalizer-presets").max_height(tall);
                 list.show(ui, |ui| {

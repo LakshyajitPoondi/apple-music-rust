@@ -131,12 +131,35 @@ pub struct AudioConfig {
     pub band_presets: Vec<SavedBands>,
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub filter_presets: Vec<SavedFilters>,
+    /// What the filters were last made for. Left out like the presets.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub auto_eq: Option<AutoEq>,
     /// Faster, slower or in a room.
     #[serde(skip_serializing_if = "Effect::is_plain")]
     pub effect: Effect,
     /// The ones the user saved.
     #[serde(skip_serializing_if = "Vec::is_empty")]
     pub effects: Vec<SavedEffect>,
+}
+
+/// The choices of Auto EQ and the filters that came out of them.
+#[derive(Debug, Clone, PartialEq, Default, Serialize, Deserialize)]
+#[serde(default)]
+pub struct AutoEq {
+    pub headphones: String,
+    /// Who measured them, for the ones in the list.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub reviewer: Option<String>,
+    /// The measurement the user has in a file instead.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub headphones_file: Option<PathBuf>,
+    /// Worn over the ears, not in them.
+    pub over_ear: bool,
+    pub target: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub target_file: Option<PathBuf>,
+    /// Once the equalizer has others, it is no longer this one.
+    pub points: Vec<am_core::equalizer::Point>,
 }
 
 impl AudioConfig {
@@ -260,6 +283,7 @@ impl Default for AudioConfig {
             equalizer_points: Vec::new(),
             band_presets: Vec::new(),
             filter_presets: Vec::new(),
+            auto_eq: None,
             effect: Effect::default(),
             effects: Vec::new(),
         }
@@ -1573,6 +1597,44 @@ mod tests {
         cfg.audio.band_presets.clear();
         cfg.audio.filter_presets.clear();
         assert!(!toml::to_string(&cfg).expect("save").contains("_presets"));
+    }
+
+    #[test]
+    fn auto_eq_is_written_only_when_it_was_used() {
+        use am_core::equalizer::Point;
+        let mut cfg: Config =
+            toml::from_str("[audio]\nequalizer_on = true\npreamp = -3.0").expect("older config");
+        assert_eq!(cfg.audio.auto_eq, None);
+        assert!(!toml::to_string(&cfg).expect("save").contains("auto_eq"));
+
+        let points = vec![Point {
+            frequency: 105.3,
+            gain: -3.37,
+            q: 0.707,
+            ..Point::default()
+        }];
+        cfg.audio.equalizer_points = points.clone();
+        cfg.audio.auto_eq = Some(AutoEq {
+            headphones: "Mine \"old\"".into(),
+            headphones_file: Some("C:\\Music\\mine.csv".into()),
+            over_ear: true,
+            target: "Harman over-ear 2018".into(),
+            points,
+            ..AutoEq::default()
+        });
+        cfg.audio.filter_presets = vec![SavedFilters {
+            name: "Studio".into(),
+            preamp: 0.0,
+            points: Vec::new(),
+        }];
+        let dir = tempfile::tempdir().expect("tempdir");
+        let path = dir.path().join("config.toml");
+        cfg.save(&path).expect("save");
+        assert_eq!(Config::load_strict(&path).expect("load"), cfg);
+
+        // One with less in it doesn't cost the whole file.
+        let less: Config = toml::from_str("[audio.auto_eq]\nheadphones = \"X\"").expect("less");
+        assert_eq!(less.audio.auto_eq.expect("kept").headphones, "X");
     }
 
     #[test]

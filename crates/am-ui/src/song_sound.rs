@@ -49,6 +49,8 @@ pub enum SoundMsg {
     Profile(Option<String>),
     /// The equalizers the user saved.
     Preset(crate::eq_presets::PresetMsg),
+    /// The equalizer made for the headphones.
+    Auto(crate::auto_eq::AutoMsg),
     ToggleEven,
     ToggleMonoAudio,
     Effect(Effect),
@@ -177,6 +179,7 @@ pub(crate) struct SongSound {
     changed: bool,
     timer: Option<Timer>,
     pub(crate) presets: crate::eq_presets::Presets,
+    pub(crate) auto_eq: crate::auto_eq::AutoEq,
     /// The songs that have an effect of their own.
     effects: HashMap<String, Effect>,
     /// The library has to be read again.
@@ -457,6 +460,7 @@ impl App {
                 return Task::none();
             }
             SoundMsg::Preset(message) => return self.update_presets(message),
+            SoundMsg::Auto(message) => return self.update_auto_eq(message),
             SoundMsg::ToggleEven => {
                 let audio = &mut self.services.config.lock().audio;
                 audio.even_volume = !audio.even_volume;

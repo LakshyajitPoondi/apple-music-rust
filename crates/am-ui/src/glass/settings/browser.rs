@@ -194,6 +194,7 @@ fn find(query: &str) -> Vec<Hit> {
                 "Volume Step",
             ],
             Effects => &[
+                "Auto EQ",
                 "Even volume",
                 "Mono Audio",
                 "Equalizer by Genre",
@@ -296,6 +297,7 @@ fn find(query: &str) -> Vec<Hit> {
                 "Mix Length" => "automix duration medium automatic",
                 "Gapless Playback" => "gapless seamless transition silence",
                 "Preload Next Songs" => "preload prefetch buffer cache next memory",
+                "Auto EQ" => "autoeq headphones earphones in-ear over-ear harman target measurement",
                 "Equalizer" => "eq bass equaliser filters late night dynamic range compression drc",
                 "Mono Audio" => "mono downmix stereo combine channels accessibility single ear",
                 "Preset" => "late night drc",
@@ -591,7 +593,9 @@ impl GlassApp {
                 .animate(Id::new("settings-step"), depth, Tuning::SMOOTH);
             (depth - progress).clamp(-1.0, 1.0) * width * 0.32
         };
-        let find_key = super::super::take_command(&mut ui.ctx.input, Key::Char('f'));
+        // The keys are for the window over the page.
+        let covered = app.sound.auto_eq.window.is_some();
+        let find_key = !covered && super::super::take_command(&mut ui.ctx.input, Key::Char('f'));
         if find_key && !index_visible {
             ui.ctx.set(focus_search, true);
             self.send(Message::Navigate(crate::Screen::Settings));
@@ -628,6 +632,7 @@ impl GlassApp {
                     // From the section Back leads to the list, and only from there out of a search.
                     let here = !remote || ui.ctx.zone_in_use() == Some(tv::SECTIONS);
                     if here
+                        && !covered
                         && !query.is_empty()
                         && ui.ctx.input.preedit.is_none()
                         && ui.ctx.input.take_key(Key::Escape)

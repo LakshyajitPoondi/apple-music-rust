@@ -18324,6 +18324,622 @@ en-US Sing is turning the voice down: the song keeps its sample rate and bit dep
 tr Sing sesi kısıyor: şarkının örnekleme hızı ve bit derinliği korunur, ancak örnekleri değişir.
 ar يخفض Sing الصوت: تحتفظ الأغنية بمعدل العينة وعمق البت، لكن عيناتها تتغير.
 
+The measurement can't be downloaded. Check the connection and try again.
+it Impossibile scaricare la misurazione. Controlla la connessione e riprova.
+zh-Hans 无法下载测量数据。请检查网络连接后重试。
+zh-Hant 無法下載量測資料。請檢查網路連線後再試一次。
+ja 測定データをダウンロードできません。接続を確認してもう一度お試しください。
+es No se puede descargar la medición. Comprueba la conexión e inténtalo de nuevo.
+fr Impossible de télécharger la mesure. Vérifiez la connexion et réessayez.
+de Die Messung kann nicht geladen werden. Prüfe die Verbindung und versuche es erneut.
+ru Не удаётся загрузить измерение. Проверьте подключение и повторите попытку.
+pt Não é possível baixar a medição. Verifique a conexão e tente novamente.
+ko 측정 데이터를 다운로드할 수 없습니다. 연결을 확인하고 다시 시도하세요.
+tr Ölçüm indirilemiyor. Bağlantıyı denetleyip yeniden deneyin.
+ar يتعذّر تنزيل القياس. تحقّق من الاتصال وحاول مرة أخرى.
+
+This measurement isn't online any more. Choose another one.
+it Questa misurazione non è più online. Scegline un'altra.
+zh-Hans 此测量数据已不在网上。请选择其他数据。
+zh-Hant 此量測資料已不在網路上。請選擇其他資料。
+ja この測定データはもう公開されていません。別のものを選んでください。
+es Esta medición ya no está en línea. Elige otra.
+fr Cette mesure n'est plus en ligne. Choisissez-en une autre.
+de Diese Messung ist nicht mehr online. Wähle eine andere.
+ru Этого измерения больше нет в сети. Выберите другое.
+pt Esta medição não está mais online. Escolha outra.
+ko 이 측정 데이터는 더 이상 온라인에 없습니다. 다른 것을 선택하세요.
+tr Bu ölçüm artık çevrimiçi değil. Başka bir tane seçin.
+ar لم يعد هذا القياس متاحًا على الإنترنت. اختر قياسًا آخر.
+
+The site with the measurements doesn't answer now (error {0}). Try again later.
+it Il sito delle misurazioni ora non risponde (errore {0}). Riprova più tardi.
+zh-Hans 测量数据网站暂时没有响应（错误 {0}）。请稍后重试。
+zh-Hant 量測資料網站目前沒有回應（錯誤 {0}）。請稍後再試。
+ja 測定データのサイトが現在応答していません（エラー {0}）。後でもう一度お試しください。
+es El sitio de las mediciones no responde ahora (error {0}). Inténtalo más tarde.
+fr Le site des mesures ne répond pas pour le moment (erreur {0}). Réessayez plus tard.
+de Die Seite mit den Messungen antwortet gerade nicht (Fehler {0}). Versuche es später erneut.
+ru Сайт с измерениями сейчас не отвечает (ошибка {0}). Повторите попытку позже.
+pt O site das medições não responde agora (erro {0}). Tente mais tarde.
+ko 측정 데이터 사이트가 지금 응답하지 않습니다(오류 {0}). 나중에 다시 시도하세요.
+tr Ölçümlerin bulunduğu site şu anda yanıt vermiyor (hata {0}). Daha sonra yeniden deneyin.
+ar موقع القياسات لا يستجيب الآن (الخطأ {0}). حاول مرة أخرى لاحقًا.
+
+This measurement can't be read. Choose another one.
+it Impossibile leggere questa misurazione. Scegline un'altra.
+zh-Hans 无法读取此测量数据。请选择其他数据。
+zh-Hant 無法讀取此量測資料。請選擇其他資料。
+ja この測定データを読み取れません。別のものを選んでください。
+es No se puede leer esta medición. Elige otra.
+fr Impossible de lire cette mesure. Choisissez-en une autre.
+de Diese Messung kann nicht gelesen werden. Wähle eine andere.
+ru Не удаётся прочитать это измерение. Выберите другое.
+pt Não é possível ler esta medição. Escolha outra.
+ko 이 측정 데이터를 읽을 수 없습니다. 다른 것을 선택하세요.
+tr Bu ölçüm okunamıyor. Başka bir tane seçin.
+ar تتعذّر قراءة هذا القياس. اختر قياسًا آخر.
+
+The file can't be opened. Choose it again.
+it Impossibile aprire il file. Sceglilo di nuovo.
+zh-Hans 无法打开文件。请重新选择。
+zh-Hant 無法打開檔案。請重新選擇。
+ja ファイルを開けません。もう一度選んでください。
+es No se puede abrir el archivo. Elígelo de nuevo.
+fr Impossible d'ouvrir le fichier. Choisissez-le à nouveau.
+de Die Datei kann nicht geöffnet werden. Wähle sie erneut aus.
+ru Не удаётся открыть файл. Выберите его ещё раз.
+pt Não é possível abrir o arquivo. Escolha-o novamente.
+ko 파일을 열 수 없습니다. 다시 선택하세요.
+tr Dosya açılamıyor. Yeniden seçin.
+ar يتعذّر فتح الملف. اختره مرة أخرى.
+
+The file is too big to be a measurement.
+it Il file è troppo grande per essere una misurazione.
+zh-Hans 文件过大，不可能是测量数据。
+zh-Hant 檔案過大，不可能是量測資料。
+ja ファイルが大きすぎます。測定データではないようです。
+es El archivo es demasiado grande para ser una medición.
+fr Le fichier est trop gros pour être une mesure.
+de Die Datei ist zu groß für eine Messung.
+ru Файл слишком большой для измерения.
+pt O arquivo é grande demais para ser uma medição.
+ko 파일이 너무 커서 측정 데이터로 볼 수 없습니다.
+tr Dosya bir ölçüm olamayacak kadar büyük.
+ar الملف أكبر من أن يكون قياسًا.
+
+The file goes from {0} Hz to {1} Hz. It has to cover at least 100 Hz to 8000 Hz.
+it Il file va da {0} Hz a {1} Hz. Deve coprire almeno da 100 Hz a 8000 Hz.
+zh-Hans 文件的范围是 {0} Hz 到 {1} Hz。至少要覆盖 100 Hz 到 8000 Hz。
+zh-Hant 檔案的範圍是 {0} Hz 到 {1} Hz。至少要涵蓋 100 Hz 到 8000 Hz。
+ja ファイルの範囲は{0} Hzから{1} Hzです。少なくとも100 Hzから8000 Hzまで必要です。
+es El archivo va de {0} Hz a {1} Hz. Debe cubrir al menos de 100 Hz a 8000 Hz.
+fr Le fichier va de {0} Hz à {1} Hz. Il doit couvrir au moins de 100 Hz à 8000 Hz.
+de Die Datei reicht von {0} Hz bis {1} Hz. Sie muss mindestens 100 Hz bis 8000 Hz abdecken.
+ru Файл охватывает от {0} Гц до {1} Гц. Нужно как минимум от 100 Гц до 8000 Гц.
+pt O arquivo vai de {0} Hz a {1} Hz. Ele precisa cobrir pelo menos de 100 Hz a 8000 Hz.
+ko 파일의 범위는 {0} Hz부터 {1} Hz까지입니다. 최소한 100 Hz부터 8000 Hz까지 포함해야 합니다.
+tr Dosya {0} Hz ile {1} Hz arasını kapsıyor. En az 100 Hz ile 8000 Hz arasını kapsamalı.
+ar يمتد الملف من {0} هرتز إلى {1} هرتز. يجب أن يغطي على الأقل من 100 هرتز إلى 8000 هرتز.
+
+The file has nothing between {0} Hz and {1} Hz.
+it Il file non ha nulla tra {0} Hz e {1} Hz.
+zh-Hans 文件在 {0} Hz 和 {1} Hz 之间没有数据。
+zh-Hant 檔案在 {0} Hz 和 {1} Hz 之間沒有資料。
+ja ファイルには{0} Hzから{1} Hzの間のデータがありません。
+es El archivo no tiene nada entre {0} Hz y {1} Hz.
+fr Le fichier ne contient rien entre {0} Hz et {1} Hz.
+de Die Datei enthält nichts zwischen {0} Hz und {1} Hz.
+ru В файле нет данных между {0} Гц и {1} Гц.
+pt O arquivo não tem nada entre {0} Hz e {1} Hz.
+ko 파일에 {0} Hz와 {1} Hz 사이의 데이터가 없습니다.
+tr Dosyada {0} Hz ile {1} Hz arasında hiçbir şey yok.
+ar لا يحتوي الملف على بيانات بين {0} هرتز و{1} هرتز.
+
+This isn't a measurement. The file needs a frequency and a level on each line.
+it Questa non è una misurazione. Il file deve avere una frequenza e un livello su ogni riga.
+zh-Hans 这不是测量数据。文件的每一行都需要有频率和电平。
+zh-Hant 這不是量測資料。檔案的每一行都需要有頻率和音量值。
+ja これは測定データではありません。各行に周波数とレベルが必要です。
+es Esto no es una medición. El archivo necesita una frecuencia y un nivel en cada línea.
+fr Ce n'est pas une mesure. Le fichier doit contenir une fréquence et un niveau sur chaque ligne.
+de Das ist keine Messung. Die Datei braucht in jeder Zeile eine Frequenz und einen Pegel.
+ru Это не измерение. В каждой строке файла должны быть частота и уровень.
+pt Isto não é uma medição. O arquivo precisa de uma frequência e um nível em cada linha.
+ko 측정 데이터가 아닙니다. 파일의 각 줄에 주파수와 레벨이 있어야 합니다.
+tr Bu bir ölçüm değil. Dosyanın her satırında bir frekans ve bir düzey olmalı.
+ar هذا ليس قياسًا. يحتاج الملف إلى تردد ومستوى في كل سطر.
+
+Calculating took too long. Try again.
+it Il calcolo ha richiesto troppo tempo. Riprova.
+zh-Hans 计算时间过长。请重试。
+zh-Hant 計算時間過長。請再試一次。
+ja 計算に時間がかかりすぎました。もう一度お試しください。
+es El cálculo tardó demasiado. Inténtalo de nuevo.
+fr Le calcul a pris trop de temps. Réessayez.
+de Die Berechnung hat zu lange gedauert. Versuche es erneut.
+ru Расчёт занял слишком много времени. Повторите попытку.
+pt O cálculo demorou demais. Tente novamente.
+ko 계산이 너무 오래 걸렸습니다. 다시 시도하세요.
+tr Hesaplama çok uzun sürdü. Yeniden deneyin.
+ar استغرق الحساب وقتًا طويلًا. حاول مرة أخرى.
+
+The EQ can't be calculated. Try again.
+it Impossibile calcolare l'EQ. Riprova.
+zh-Hans 无法计算 EQ。请重试。
+zh-Hant 無法計算 EQ。請再試一次。
+ja EQを計算できません。もう一度お試しください。
+es No se puede calcular el EQ. Inténtalo de nuevo.
+fr Impossible de calculer l'EQ. Réessayez.
+de Der EQ kann nicht berechnet werden. Versuche es erneut.
+ru Не удаётся рассчитать эквалайзер. Повторите попытку.
+pt Não é possível calcular o EQ. Tente novamente.
+ko EQ를 계산할 수 없습니다. 다시 시도하세요.
+tr EQ hesaplanamıyor. Yeniden deneyin.
+ar يتعذّر حساب المعادل. حاول مرة أخرى.
+
+Choose the measurement
+it Scegli la misurazione
+zh-Hans 选择测量数据
+zh-Hant 選擇量測資料
+ja 測定データを選択
+es Elige la medición
+fr Choisissez la mesure
+de Messung auswählen
+ru Выберите измерение
+pt Escolha a medição
+ko 측정 데이터 선택
+tr Ölçümü seçin
+ar اختر القياس
+
+Choose the target
+it Scegli il suono di riferimento
+zh-Hans 选择目标曲线
+zh-Hant 選擇目標曲線
+ja ターゲットを選択
+es Elige el objetivo
+fr Choisissez la cible
+de Zielkurve auswählen
+ru Выберите целевую кривую
+pt Escolha o alvo
+ko 타깃 선택
+tr Hedefi seçin
+ar اختر الهدف
+
+Auto EQ
+it EQ automatico
+zh-Hans 自动 EQ
+zh-Hant 自動 EQ
+ja 自動EQ
+es EQ automático
+fr EQ automatique
+de Auto-EQ
+ru Автоэквалайзер
+pt EQ automático
+ko 자동 EQ
+tr Otomatik EQ
+ar المعادل التلقائي
+
+Tuned to {0}
+it Regolato su {0}
+zh-Hans 已调校至 {0}
+zh-Hant 已調校至 {0}
+ja {0}に合わせて調整済み
+es Ajustado a {0}
+fr Réglé sur {0}
+de Abgestimmt auf {0}
+ru Настроено на {0}
+pt Ajustado para {0}
+ko {0}에 맞게 조정됨
+tr {0} hedefine göre ayarlandı
+ar مضبوط على {0}
+
+Tune for your headphones
+it Regola per le tue cuffie
+zh-Hans 为你的耳机调校
+zh-Hant 為你的耳機調校
+ja お使いのヘッドフォンに合わせる
+es Ajusta el sonido a tus auriculares
+fr Régler pour votre casque
+de Auf deine Kopfhörer abstimmen
+ru Настройка под ваши наушники
+pt Ajuste para seus fones
+ko 내 헤드폰에 맞게 조정
+tr Kulaklığınıza göre ayarlayın
+ar اضبط الصوت لسماعاتك
+
+Pick your model and the app makes the EQ.
+it Scegli il modello e l'app crea l'EQ.
+zh-Hans 选择你的型号，App 会生成 EQ。
+zh-Hant 選擇你的型號，App 會產生 EQ。
+ja 機種を選ぶと、アプリがEQを作ります。
+es Elige tu modelo y la app crea el EQ.
+fr Choisissez votre modèle et l'app crée l'EQ.
+de Wähle dein Modell und die App erstellt den EQ.
+ru Выберите модель, и приложение создаст эквалайзер.
+pt Escolha seu modelo e o app cria o EQ.
+ko 모델을 선택하면 앱이 EQ를 만듭니다.
+tr Modelinizi seçin, uygulama EQ'yu oluştursun.
+ar اختر طراز سماعاتك وسينشئ التطبيق المعادل.
+
+Set up
+it Configura
+zh-Hans 设置
+zh-Hant 設定
+ja 設定
+es Configurar
+fr Configurer
+de Einrichten
+ru Настроить
+pt Configurar
+ko 설정
+tr Ayarla
+ar إعداد
+
+Create EQ
+it Crea EQ
+zh-Hans 创建 EQ
+zh-Hant 建立 EQ
+ja EQを作成
+es Crear EQ
+fr Créer l'EQ
+de EQ erstellen
+ru Создать эквалайзер
+pt Criar EQ
+ko EQ 만들기
+tr EQ Oluştur
+ar إنشاء المعادل
+
+Headphones
+it Cuffie
+zh-Hans 耳机
+zh-Hant 耳機
+ja ヘッドフォン
+es Auriculares
+fr Casque
+de Kopfhörer
+ru Наушники
+pt Fones
+ko 헤드폰
+tr Kulaklık
+ar سماعات الرأس
+
+Search your model
+it Cerca il tuo modello
+zh-Hans 搜索你的型号
+zh-Hant 搜尋你的型號
+ja 機種を検索
+es Busca tu modelo
+fr Recherchez votre modèle
+de Modell suchen
+ru Найдите свою модель
+pt Busque seu modelo
+ko 모델 검색
+tr Modelinizi arayın
+ar ابحث عن طراز سماعاتك
+
+Import a measurement
+it Importa una misurazione
+zh-Hans 导入测量数据
+zh-Hant 輸入量測資料
+ja 測定データを読み込む
+es Importar una medición
+fr Importer une mesure
+de Messung importieren
+ru Импортировать измерение
+pt Importar uma medição
+ko 측정 데이터 가져오기
+tr Ölçüm içe aktar
+ar استيراد قياس
+
+Measured by {0}
+it Misurato da {0}
+zh-Hans 由 {0} 测量
+zh-Hant 由 {0} 量測
+ja 測定：{0}
+es Medido por {0}
+fr Mesuré par {0}
+de Gemessen von {0}
+ru Измерено: {0}
+pt Medido por {0}
+ko 측정: {0}
+tr Ölçen: {0}
+ar القياس من {0}
+
+How do you wear them?
+it Come le indossi?
+zh-Hans 佩戴方式是什么？
+zh-Hant 佩戴方式是什麼？
+ja どのように装着しますか？
+es ¿Cómo te los pones?
+fr Comment se portent-ils ?
+de Wie trägst du sie?
+ru Как вы их носите?
+pt Como você os usa?
+ko 어떻게 착용하나요?
+tr Nasıl takıyorsunuz?
+ar كيف ترتديها؟
+
+Target sound
+it Suono desiderato
+zh-Hans 目标声音
+zh-Hant 目標聲音
+ja 目標の音
+es Sonido objetivo
+fr Son cible
+de Zielklang
+ru Целевое звучание
+pt Som desejado
+ko 목표 사운드
+tr Hedef ses
+ar الصوت المستهدف
+
+Choose your headphones first.
+it Scegli prima le cuffie.
+zh-Hans 请先选择耳机。
+zh-Hant 請先選擇耳機。
+ja 先にヘッドフォンを選んでください。
+es Elige primero tus auriculares.
+fr Choisissez d'abord votre casque.
+de Wähle zuerst deine Kopfhörer.
+ru Сначала выберите наушники.
+pt Escolha primeiro seus fones.
+ko 먼저 헤드폰을 선택하세요.
+tr Önce kulaklığınızı seçin.
+ar اختر سماعاتك أولًا.
+
+Choose how you wear them first.
+it Scegli prima come le indossi.
+zh-Hans 请先选择佩戴方式。
+zh-Hant 請先選擇佩戴方式。
+ja 先に装着方法を選んでください。
+es Elige primero cómo te los pones.
+fr Choisissez d'abord comment ils se portent.
+de Wähle zuerst, wie du sie trägst.
+ru Сначала укажите, как вы их носите.
+pt Escolha primeiro como você os usa.
+ko 먼저 착용 방식을 선택하세요.
+tr Önce nasıl taktığınızı seçin.
+ar اختر أولًا كيف ترتديها.
+
+{0} (recommended)
+it {0} (consigliato)
+zh-Hans {0}（推荐）
+zh-Hant {0}（建議）
+ja {0}（推奨）
+es {0} (recomendado)
+fr {0} (recommandé)
+de {0} (empfohlen)
+ru {0} (рекомендуется)
+pt {0} (recomendado)
+ko {0}(권장)
+tr {0} (önerilen)
+ar {0} (موصى به)
+
+Import a target
+it Importa un suono di riferimento
+zh-Hans 导入目标曲线
+zh-Hant 輸入目標曲線
+ja ターゲットを読み込む
+es Importar un objetivo
+fr Importer une cible
+de Zielkurve importieren
+ru Импортировать целевую кривую
+pt Importar um alvo
+ko 타깃 가져오기
+tr Hedef içe aktar
+ar استيراد هدف
+
+Downloading the measurement…
+it Download della misurazione…
+zh-Hans 正在下载测量数据…
+zh-Hant 正在下載量測資料…
+ja 測定データをダウンロード中…
+es Descargando la medición…
+fr Téléchargement de la mesure…
+de Messung wird geladen …
+ru Загрузка измерения…
+pt Baixando a medição…
+ko 측정 데이터 다운로드 중…
+tr Ölçüm indiriliyor…
+ar جارٍ تنزيل القياس…
+
+Reading the measurement…
+it Lettura della misurazione…
+zh-Hans 正在读取测量数据…
+zh-Hant 正在讀取量測資料…
+ja 測定データを読み取り中…
+es Leyendo la medición…
+fr Lecture de la mesure…
+de Messung wird gelesen …
+ru Чтение измерения…
+pt Lendo a medição…
+ko 측정 데이터 읽는 중…
+tr Ölçüm okunuyor…
+ar جارٍ قراءة القياس…
+
+Calculating the EQ…
+it Calcolo dell'EQ…
+zh-Hans 正在计算 EQ…
+zh-Hant 正在計算 EQ…
+ja EQを計算中…
+es Calculando el EQ…
+fr Calcul de l'EQ…
+de EQ wird berechnet …
+ru Расчёт эквалайзера…
+pt Calculando o EQ…
+ko EQ 계산 중…
+tr EQ hesaplanıyor…
+ar جارٍ حساب المعادل…
+
+Equalizer by Genre is on: it replaces this EQ on some songs.
+it Equalizzatore per genere è attivo: sostituisce questo EQ in alcuni brani.
+zh-Hans “按流派均衡”已开启：在部分歌曲中会取代此 EQ。
+zh-Hant 「依類型等化」已開啟：在部分歌曲中會取代此 EQ。
+ja 「ジャンル別イコライザ」がオンです：一部の曲ではこのEQの代わりに使われます。
+es Ecualizador por género está activado: sustituye este EQ en algunas canciones.
+fr Égaliseur par genre est activé : il remplace cet EQ sur certains morceaux.
+de „Equalizer nach Genre“ ist an: Er ersetzt diesen EQ bei manchen Titeln.
+ru Эквалайзер по жанру включён: в некоторых песнях он заменяет этот.
+pt Equalizador por gênero está ativado: ele substitui este EQ em algumas músicas.
+ko 장르별 이퀄라이저가 켜져 있습니다. 일부 노래에서는 이 EQ를 대신합니다.
+tr Türe Göre Ekolayzer açık: bazı şarkılarda bu EQ'nun yerini alır.
+ar المعادل حسب النوع قيد التشغيل: يحل محل هذا المعادل في بعض الأغاني.
+
+Bit-perfect is on: no equalizer is heard.
+it Il bit-perfect è attivo: nessun equalizzatore si sente.
+zh-Hans 比特完美已开启：任何均衡器都不会生效。
+zh-Hant 位元完美已開啟：任何等化器都不會生效。
+ja ビットパーフェクトがオンです：イコライザは効きません。
+es Bit-perfect está activado: no se oye ningún ecualizador.
+fr Le mode bit-perfect est activé : aucun égaliseur n'est audible.
+de Die bitgenaue Wiedergabe ist an: Kein Equalizer ist zu hören.
+ru Bit-perfect включён: никакой эквалайзер не слышен.
+pt O bit-perfect está ativado: nenhum equalizador é ouvido.
+ko 비트 퍼펙트가 켜져 있습니다. 이퀄라이저가 적용되지 않습니다.
+tr Bit-perfect açık: hiçbir ekolayzer duyulmaz.
+ar التشغيل المطابق للأصل قيد التشغيل: لا يُسمع أي معادل.
+
+Your EQ is on
+it Il tuo EQ è attivo
+zh-Hans 你的 EQ 已开启
+zh-Hant 你的 EQ 已開啟
+ja EQがオンになりました
+es Tu EQ está activado
+fr Votre EQ est activé
+de Dein EQ ist an
+ru Ваш эквалайзер включён
+pt Seu EQ está ativado
+ko EQ가 켜졌습니다
+tr EQ'nuz açık
+ar المعادل الخاص بك قيد التشغيل
+
+In-ear
+it In-ear
+zh-Hans 入耳式
+zh-Hant 入耳式
+ja イヤフォン型
+es Intraurales
+fr Intra-auriculaires
+de In-Ear
+ru Внутриканальные
+pt Intra-auriculares
+ko 인이어
+tr Kulak içi
+ar داخل الأذن
+
+Over-ear
+it Circumaurali
+zh-Hans 头戴式
+zh-Hant 耳罩式
+ja ヘッドフォン型
+es Circumaurales
+fr Circum-auriculaires
+de Over-Ear
+ru Полноразмерные
+pt Circumaurais
+ko 오버이어
+tr Kulak üstü
+ar فوق الأذن
+
+No headphones with this name.
+it Nessuna cuffia con questo nome.
+zh-Hans 没有此名称的耳机。
+zh-Hant 沒有此名稱的耳機。
+ja この名前のヘッドフォンはありません。
+es No hay auriculares con este nombre.
+fr Aucun casque ne porte ce nom.
+de Keine Kopfhörer mit diesem Namen.
+ru Нет наушников с таким названием.
+pt Nenhum fone com este nome.
+ko 이 이름의 헤드폰이 없습니다.
+tr Bu adda bir kulaklık yok.
+ar لا توجد سماعات بهذا الاسم.
+
+Now|sound
+it Ora
+zh-Hans 当前
+zh-Hant 目前
+ja 現在
+es Ahora
+fr Actuel
+de Jetzt
+ru Сейчас
+pt Agora
+ko 현재
+tr Şimdi
+ar الآن
+
+Target|sound
+it Riferimento
+zh-Hans 目标
+zh-Hant 目標
+ja ターゲット
+es Objetivo
+fr Cible
+de Ziel
+ru Цель
+pt Alvo
+ko 타깃
+tr Hedef
+ar الهدف
+
+With Auto EQ
+it Con EQ automatico
+zh-Hans 使用自动 EQ
+zh-Hant 使用自動 EQ
+ja 自動EQ使用時
+es Con EQ automático
+fr Avec l'EQ automatique
+de Mit Auto-EQ
+ru С автоэквалайзером
+pt Com EQ automático
+ko 자동 EQ 적용
+tr Otomatik EQ ile
+ar مع المعادل التلقائي
+
+Graph: now {0} dB away from the target, {1} dB with Auto EQ
+it Grafico: ora a {0} dB dal riferimento, {1} dB con EQ automatico
+zh-Hans 图表：当前与目标相差 {0} dB，使用自动 EQ 后相差 {1} dB
+zh-Hant 圖表：目前與目標相差 {0} dB，使用自動 EQ 後相差 {1} dB
+ja グラフ：ターゲットとの差は現在{0} dB、自動EQ使用時は{1} dB
+es Gráfico: ahora a {0} dB del objetivo, {1} dB con EQ automático
+fr Graphique : actuellement à {0} dB de la cible, {1} dB avec l'EQ automatique
+de Diagramm: jetzt {0} dB vom Ziel entfernt, {1} dB mit Auto-EQ
+ru График: сейчас отклонение от цели {0} дБ, с автоэквалайзером {1} дБ
+pt Gráfico: agora a {0} dB do alvo, {1} dB com EQ automático
+ko 그래프: 타깃과의 차이는 현재 {0} dB, 자동 EQ 적용 시 {1} dB
+tr Grafik: şu anda hedeften {0} dB uzakta, Otomatik EQ ile {1} dB
+ar الرسم البياني: الفرق عن الهدف الآن {0} ديسيبل، ومع المعادل التلقائي {1} ديسيبل
+
+Harman in-ear 2019, less bass
+it Harman in-ear 2019, meno bassi
+zh-Hans Harman in-ear 2019，低音较少
+zh-Hant Harman in-ear 2019，低音較少
+ja Harman in-ear 2019、低音控えめ
+es Harman in-ear 2019, menos graves
+fr Harman in-ear 2019, moins de basses
+de Harman in-ear 2019, weniger Bass
+ru Harman in-ear 2019, меньше басов
+pt Harman in-ear 2019, menos graves
+ko Harman in-ear 2019, 저음 줄임
+tr Harman in-ear 2019, daha az bas
+ar Harman in-ear 2019، جهير أقل
+
+Harman over-ear 2018, less bass
+it Harman over-ear 2018, meno bassi
+zh-Hans Harman over-ear 2018，低音较少
+zh-Hant Harman over-ear 2018，低音較少
+ja Harman over-ear 2018、低音控えめ
+es Harman over-ear 2018, menos graves
+fr Harman over-ear 2018, moins de basses
+de Harman over-ear 2018, weniger Bass
+ru Harman over-ear 2018, меньше басов
+pt Harman over-ear 2018, menos graves
+ko Harman over-ear 2018, 저음 줄임
+tr Harman over-ear 2018, daha az bas
+ar Harman over-ear 2018، جهير أقل
+
 Mono Audio
 it Audio mono
 zh-Hans 单声道音频
