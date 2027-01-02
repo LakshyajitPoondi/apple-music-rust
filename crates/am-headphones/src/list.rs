@@ -27,7 +27,18 @@ impl Entry {
     }
 }
 
-/// A name as it is searched: small letters and digits only.
+/// The letters with an accent that are in the list, and how they are also written.
+const ACCENTS: [(char, char); 5] = [('á', 'a'), ('é', 'e'), ('ö', 'o'), ('ø', 'o'), ('ü', 'u')];
+
+/// A letter as it is searched: small, and without its accent.
+fn plain(letter: char) -> impl Iterator<Item = char> {
+    letter.to_lowercase().map(|small| {
+        let accent = ACCENTS.iter().find(|accent| accent.0 == small);
+        accent.map_or(small, |accent| accent.1)
+    })
+}
+
+/// A name as it is searched: small letters without accents, and digits.
 struct Key {
     text: String,
     /// Where its words begin. Letters and digits next to each other are two words.
@@ -116,7 +127,7 @@ impl Key {
                 if class != before {
                     starts.push(text.len());
                 }
-                text.extend(letter.to_lowercase());
+                text.extend(plain(letter));
             }
             before = class;
         }
@@ -176,16 +187,12 @@ pub(crate) fn commit() -> &'static str {
 }
 
 /// The measurements whose name has every word of `text`, the best answers first.
-/// Capitals, spaces, punctuation and the order of the words don't matter.
+/// Capitals, accents, spaces, punctuation and the order of the words don't matter.
 pub fn search(text: &str) -> Vec<&'static Entry> {
-    let plain = |word: &str| -> String {
-        let letters = word.chars().filter(|letter| letter.is_alphanumeric());
-        letters.flat_map(char::to_lowercase).collect()
-    };
     let words: Vec<String> = text
         .split(|letter: char| !letter.is_alphanumeric())
         .filter(|word| !word.is_empty())
-        .map(plain)
+        .map(|word| word.chars().flat_map(plain).collect())
         .collect();
     let whole = words.concat();
     if whole.is_empty() {
@@ -263,6 +270,32 @@ mod tests {
         assert_eq!(names("hd600")[0], "Sennheiser HD 600");
         assert_eq!(names("(hd) 600!")[0], "Sennheiser HD 600");
         assert!(names("rØde nth100").contains(&"RØDE NTH-100"));
+    }
+
+    #[test]
+    fn plain_letters_find_accented_names() {
+        for (text, name) in [
+            ("rode nth", "RØDE NTH-100"),
+            ("erlkonig", "Vision Ears Erlkönig"),
+            ("lea", "Tripowin Leá"),
+            ("ecoute", "écoute Audio TH1 (passive)"),
+            ("aur audio", "AüR Audio Aure"),
+        ] {
+            assert!(names(text).contains(&name), "{text}");
+        }
+        let accented = entries().iter().filter(|entry| !entry.name.is_ascii());
+        let mut count = 0;
+        for entry in accented {
+            let text: String = entry.name.chars().flat_map(plain).collect();
+            // A new list may bring a letter that isn't in the table.
+            assert!(text.is_ascii(), "{}", entry.name);
+            let found = search(&text);
+            assert_eq!(found[0].name, entry.name);
+            assert!(found.contains(&entry));
+            assert_eq!(search(entry.name), found);
+            count += 1;
+        }
+        assert!(count > 0);
     }
 
     #[test]
