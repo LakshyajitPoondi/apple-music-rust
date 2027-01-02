@@ -186,10 +186,17 @@ fn find(query: &str) -> Vec<Hit> {
                 "Sleep Timer",
                 "Blocked from Stations",
             ],
-            Quality => &["Song Format", "Audio Output", "Bit-perfect", "Volume Step"],
+            Quality => &[
+                "Song Format",
+                "Audio Output",
+                "Bit-perfect",
+                "Match Sample Rate",
+                "Volume Step",
+            ],
             Effects => &[
                 "Auto EQ",
                 "Even volume",
+                "Mono Audio",
                 "Equalizer by Genre",
                 "Equalizer",
                 "Equalizer type",
@@ -284,6 +291,7 @@ fn find(query: &str) -> Vec<Hit> {
                 "Song Format" => "lossless hi-res alac aac dolby atmos format",
                 "Audio Output" => "speakers devices dac headphones",
                 "Bit-perfect" => "exclusive wasapi",
+                "Match Sample Rate" => "exclusive wasapi khz frequency equalizer eq effects",
                 "Song Transitions" => "automix crossfade fade transition between songs",
                 "Fade Length" => "crossfade duration",
                 "Mix Length" => "automix duration medium automatic",
@@ -291,6 +299,7 @@ fn find(query: &str) -> Vec<Hit> {
                 "Preload Next Songs" => "preload prefetch buffer cache next memory",
                 "Auto EQ" => "autoeq headphones earphones in-ear over-ear harman target measurement",
                 "Equalizer" => "eq bass equaliser filters late night dynamic range compression drc",
+                "Mono Audio" => "mono downmix stereo combine channels accessibility single ear",
                 "Preset" => "late night drc",
                 "Language" => "english",
                 "Remember Library" => "startup cache playlists songs",
@@ -817,6 +826,9 @@ mod tests {
         assert!(find("late night")
             .iter()
             .any(|hit| hit.page == Page::Effects && hit.key == Some("Preset")));
+        assert!(find("mono downmix")
+            .iter()
+            .any(|hit| hit.page == Page::Effects && hit.key == Some("Mono Audio")));
         for (term, page, key) in [
             ("tasti laterali", Page::Shortcuts, "Mouse Side Buttons"),
             ("mouse back", Page::Shortcuts, "Mouse Side Buttons"),
