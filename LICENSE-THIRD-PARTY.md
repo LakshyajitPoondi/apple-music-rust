@@ -42,6 +42,16 @@
 - License: BSD-2-Clause, Copyright (c) 2013, Cisco Systems. All rights reserved. The
   text is in <https://github.com/cisco/openh264/blob/master/LICENSE>.
 
+## AutoEq — measurements used by the tests of `crates/am-audio`
+
+- Upstream: <https://github.com/jaakkopasanen/AutoEq>, commit `7ae0f56d53074872b028649617a22bbb4232feb7`
+- License: MIT, Copyright (c) 2018-2022 Jaakko Pasanen; the full text is in
+  `crates/am-audio/tests/assets/headphone/LICENSE-AutoEq`.
+- What was taken: the files in that folder. They are two measurements (Oriveti OD200 by
+  Jaytiss, Sennheiser HD 600 by oratory1990), two Harman targets, and the results of AutoEq
+  for the same two headphones, with the target it used for the first.
+- They are used only by the tests and aren't part of the program. No code was copied.
+
 ## References (no code copied)
 
 | Project | License | Used for |
